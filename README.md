@@ -11,7 +11,7 @@ A high-fidelity Star Wars cinematic sequence rendered in Unreal Engine 5, featur
 ##Project Showcase
 
 *Click the link below to view the final rendered cinematic sequence:*
-* **Final Render:** [`shipp.mp4`](./shipp.mp4)
+* **Final Render:** [`ship.mp4`](./ship.mp4)
 
 ---
 
